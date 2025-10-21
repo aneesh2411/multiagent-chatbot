@@ -1,0 +1,8 @@
+langchain
+langgraph
+langsmith
+python-dotenv
+langchain-groq
+langchain_tavily
+langgraph-cli[inmem]
+langchain_community
